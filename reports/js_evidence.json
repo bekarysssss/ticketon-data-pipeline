@@ -1,0 +1,112 @@
+{
+  "listing": "https://ticketon.kz/concerts?page=1",
+  "event": "https://ticketon.kz/theatres/event/esine-meni-algaysyn-aymauytov-pavlodar",
+  "results": [
+    {
+      "method": "urllib (no JS)",
+      "user_agent": "python-urllib",
+      "status": 302,
+      "location": "https://queue.ticketon.kz/?c=ticketonkz&e=mainticketonkz&ver=javascript-4.4.3&cver=511&man=mainticketonkz&enqueuetoken=REDACTED&t=https%3A%2F%2Fticketon.kz%2Fconcerts%3Fpage%3D1&kupver=cloudflare-4.4.2",
+      "set_cookie": true,
+      "server": "cloudflare"
+    },
+    {
+      "method": "urllib (no JS)",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; ",
+      "status": 302,
+      "location": "https://queue.ticketon.kz/?c=ticketonkz&e=mainticketonkz&ver=javascript-4.4.3&cver=511&man=mainticketonkz&enqueuetoken=REDACTED&t=https%3A%2F%2Fticketon.kz%2Fconcerts%3Fpage%3D1&kupver=cloudflare-4.4.2",
+      "set_cookie": true,
+      "server": "cloudflare"
+    },
+    {
+      "method": "Chromium (JS disabled)",
+      "url": "https://ticketon.kz/concerts?page=1",
+      "status": 200,
+      "title": "Концерты в Казахстане — афиша и билеты | Freedom Афиша",
+      "event_links": 54,
+      "has_jsonld": true,
+      "challenge_script_requests": 0,
+      "cookies": [
+        "ACTIVE_LOCALE_V2",
+        "Queue-it-token",
+        "Queue-it-visitorsession",
+        "QueueITAccepted-SDFrts345E-V3_mainticketonkz",
+        "__cf_bm"
+      ]
+    },
+    {
+      "method": "Chromium (JS enabled)",
+      "url": "https://ticketon.kz/concerts?page=1",
+      "status": 200,
+      "title": "Концерты в Казахстане — афиша и билеты | Freedom Афиша",
+      "event_links": 54,
+      "has_jsonld": true,
+      "challenge_script_requests": 3,
+      "cookies": [
+        "ACTIVE_LOCALE_V2",
+        "AMP_MKTG_f4000bc5f1",
+        "AMP_f4000bc5f1",
+        "Queue-it-token",
+        "Queue-it-visitorsession",
+        "QueueITAccepted-SDFrts345E-V3_mainticketonkz",
+        "__cf_bm",
+        "__cf_ob",
+        "_ga",
+        "_ga_1X97SKS9N3",
+        "_ga_61RK6KN747",
+        "_gcl_au",
+        "cf_clearance",
+        "csrf_token",
+        "test_cookie",
+        "tkt_device_id"
+      ]
+    },
+    {
+      "method": "Chromium (JS disabled)",
+      "url": "https://ticketon.kz/theatres/event/esine-meni-algaysyn-aymauytov-pavlodar",
+      "status": 200,
+      "title": "Спектакль Есіңе мені алғайсың — Театр имени Ж. Аймаутова, г. Павлодар: билеты, 16 декабря 2026 | Freedom Афиша",
+      "event_links": 3,
+      "has_jsonld": true,
+      "challenge_script_requests": 0,
+      "cookies": [
+        "ACTIVE_LOCALE_V2",
+        "Queue-it-token",
+        "Queue-it-visitorsession",
+        "QueueITAccepted-SDFrts345E-V3_mainticketonkz",
+        "__cf_bm"
+      ],
+      "show_more_button_present": false
+    },
+    {
+      "method": "Chromium (JS enabled)",
+      "url": "https://ticketon.kz/theatres/event/esine-meni-algaysyn-aymauytov-pavlodar",
+      "status": 200,
+      "title": "Спектакль Есіңе мені алғайсың — Театр имени Ж. Аймаутова, г. Павлодар: билеты, 16 декабря 2026 | Freedom Афиша",
+      "event_links": 3,
+      "has_jsonld": true,
+      "challenge_script_requests": 3,
+      "cookies": [
+        "ACTIVE_LOCALE_V2",
+        "AMP_MKTG_f4000bc5f1",
+        "AMP_f4000bc5f1",
+        "Queue-it-token",
+        "Queue-it-visitorsession",
+        "QueueITAccepted-SDFrts345E-V3_mainticketonkz",
+        "__cf_bm",
+        "__cf_ob",
+        "_ga",
+        "_ga_1X97SKS9N3",
+        "_ga_61RK6KN747",
+        "_gcl_au",
+        "cf_clearance",
+        "csrf_token",
+        "test_cookie",
+        "tkt_device_id"
+      ],
+      "show_more_button_present": true,
+      "button_label_before": "Показать ещё",
+      "button_label_after": "Скрыть"
+    }
+  ]
+}

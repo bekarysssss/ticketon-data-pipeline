@@ -1,0 +1,55 @@
+[2026-11-30T23:29:23.528+0500] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-11-30T23:29:23.535+0500] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: ticketon_etl_pipeline.scrape_events scheduled__2026-11-29T01:00:00+00:00 [queued]>
+[2026-11-30T23:29:23.538+0500] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: ticketon_etl_pipeline.scrape_events scheduled__2026-11-29T01:00:00+00:00 [queued]>
+[2026-11-30T23:29:23.539+0500] {taskinstance.py:2867} INFO - Starting attempt 1 of 3
+[2026-11-30T23:29:23.549+0500] {taskinstance.py:2890} INFO - Executing <Task(_PythonDecoratedOperator): scrape_events> on 2026-11-29 01:00:00+00:00
+[2026-11-30T23:29:23.552+0500] {standard_task_runner.py:72} INFO - Started process 117 to run task
+[2026-11-30T23:29:23.555+0500] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'ticketon_etl_pipeline', 'scrape_events', 'scheduled__2026-11-29T01:00:00+00:00', '--job-id', '2', '--raw', '--subdir', 'DAGS_FOLDER/ticketon_etl_dag.py', '--cfg-path', '/tmp/tmp800uevup']
+[2026-11-30T23:29:23.557+0500] {standard_task_runner.py:105} INFO - Job 2: Subtask scrape_events
+[2026-11-30T23:29:23.585+0500] {task_command.py:467} INFO - Running <TaskInstance: ticketon_etl_pipeline.scrape_events scheduled__2026-11-29T01:00:00+00:00 [running]> on host fb07bb7aa01b
+[2026-11-30T23:29:23.623+0500] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='kbtu-team' AIRFLOW_CTX_DAG_ID='ticketon_etl_pipeline' AIRFLOW_CTX_TASK_ID='scrape_events' AIRFLOW_CTX_EXECUTION_DATE='2026-11-29T01:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-11-29T01:00:00+00:00'
+[2026-11-30T23:29:23.624+0500] {taskinstance.py:732} INFO - ::endgroup::
+[2026-11-30T23:29:28.645+0500] {scraper.py:202} INFO - Listing https://ticketon.kz/concerts?page=1: 58 links, 54 new (total 54)
+[2026-11-30T23:29:32.167+0500] {scraper.py:202} INFO - Listing https://ticketon.kz/theatres?page=1: 76 links, 52 new (total 106)
+[2026-11-30T23:29:36.283+0500] {scraper.py:202} INFO - Listing https://ticketon.kz/children?page=1: 27 links, 21 new (total 127)
+[2026-11-30T23:29:40.364+0500] {scraper.py:202} INFO - Listing https://ticketon.kz/sports?page=1: 17 links, 14 new (total 141)
+[2026-11-30T23:29:44.356+0500] {scraper.py:202} INFO - Listing https://ticketon.kz/concerts?page=2: 58 links, 19 new (total 160)
+[2026-11-30T23:29:47.391+0500] {scraper.py:202} INFO - Listing https://ticketon.kz/theatres?page=2: 76 links, 15 new (total 175)
+[2026-11-30T23:29:50.491+0500] {scraper.py:202} INFO - Listing https://ticketon.kz/children?page=2: 27 links, 20 new (total 195)
+[2026-11-30T23:29:53.623+0500] {scraper.py:202} INFO - Listing https://ticketon.kz/sports?page=2: 17 links, 0 new (total 195)
+[2026-11-30T23:29:56.585+0500] {scraper.py:202} INFO - Listing https://ticketon.kz/concerts?page=3: 58 links, 20 new (total 215)
+[2026-11-30T23:30:00.592+0500] {scraper.py:202} INFO - Listing https://ticketon.kz/theatres?page=3: 76 links, 16 new (total 231)
+[2026-11-30T23:30:03.615+0500] {scraper.py:202} INFO - Listing https://ticketon.kz/children?page=3: 27 links, 23 new (total 254)
+[2026-11-30T23:30:06.593+0500] {scraper.py:202} INFO - Listing https://ticketon.kz/concerts?page=4: 58 links, 19 new (total 273)
+[2026-11-30T23:30:09.653+0500] {scraper.py:202} INFO - Listing https://ticketon.kz/theatres?page=4: 76 links, 15 new (total 288)
+[2026-11-30T23:30:12.615+0500] {scraper.py:202} INFO - Listing https://ticketon.kz/children?page=4: 27 links, 22 new (total 310)
+[2026-11-30T23:30:15.588+0500] {scraper.py:202} INFO - Listing https://ticketon.kz/concerts?page=5: 58 links, 20 new (total 330)
+[2026-11-30T23:30:18.582+0500] {scraper.py:202} INFO - Listing https://ticketon.kz/theatres?page=5: 76 links, 16 new (total 346)
+[2026-11-30T23:30:21.597+0500] {scraper.py:202} INFO - Listing https://ticketon.kz/children?page=5: 27 links, 21 new (total 367)
+[2026-11-30T23:30:24.701+0500] {scraper.py:202} INFO - Listing https://ticketon.kz/concerts?page=6: 58 links, 20 new (total 387)
+[2026-11-30T23:30:27.708+0500] {scraper.py:202} INFO - Listing https://ticketon.kz/theatres?page=6: 76 links, 13 new (total 400)
+[2026-11-30T23:30:29.210+0500] {scraper.py:237} INFO - Collected 400 unique event URLs
+[2026-11-30T23:31:23.569+0500] {scraper.py:247} INFO - Scraped 25/400 event pages
+[2026-11-30T23:32:17.516+0500] {scraper.py:247} INFO - Scraped 50/400 event pages
+[2026-11-30T23:33:13.876+0500] {scraper.py:247} INFO - Scraped 75/400 event pages
+[2026-11-30T23:34:05.584+0500] {scraper.py:247} INFO - Scraped 100/400 event pages
+[2026-11-30T23:34:59.123+0500] {scraper.py:247} INFO - Scraped 125/400 event pages
+[2026-11-30T23:35:50.500+0500] {scraper.py:247} INFO - Scraped 150/400 event pages
+[2026-11-30T23:36:41.360+0500] {scraper.py:247} INFO - Scraped 175/400 event pages
+[2026-11-30T23:37:33.160+0500] {scraper.py:247} INFO - Scraped 200/400 event pages
+[2026-11-30T23:38:25.377+0500] {scraper.py:247} INFO - Scraped 225/400 event pages
+[2026-11-30T23:39:17.580+0500] {scraper.py:247} INFO - Scraped 250/400 event pages
+[2026-11-30T23:40:10.250+0500] {scraper.py:247} INFO - Scraped 275/400 event pages
+[2026-11-30T23:41:02.335+0500] {scraper.py:247} INFO - Scraped 300/400 event pages
+[2026-11-30T23:41:55.468+0500] {scraper.py:247} INFO - Scraped 325/400 event pages
+[2026-11-30T23:42:46.836+0500] {scraper.py:247} INFO - Scraped 350/400 event pages
+[2026-11-30T23:43:37.971+0500] {scraper.py:247} INFO - Scraped 375/400 event pages
+[2026-11-30T23:44:34.129+0500] {scraper.py:247} INFO - Scraped 400/400 event pages
+[2026-11-30T23:44:35.769+0500] {scraper.py:260} INFO - SCRAPE DONE: {'urls_collected': 400, 'rows_scraped': 400, 'pages_failed': 0, 'rows_with_jsonld': 400, 'seconds': 911.8, 'raw_path': '/opt/airflow/project/data/raw/events_raw.csv'}
+[2026-11-30T23:44:35.770+0500] {ticketon_etl_dag.py:46} INFO - scrape_events finished: {'urls_collected': 400, 'rows_scraped': 400, 'pages_failed': 0, 'rows_with_jsonld': 400, 'seconds': 911.8, 'raw_path': '/opt/airflow/project/data/raw/events_raw.csv'}
+[2026-11-30T23:44:35.771+0500] {python.py:240} INFO - Done. Returned value was: {'urls_collected': 400, 'rows_scraped': 400, 'pages_failed': 0, 'rows_with_jsonld': 400, 'seconds': 911.8, 'raw_path': '/opt/airflow/project/data/raw/events_raw.csv'}
+[2026-11-30T23:44:35.787+0500] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-11-30T23:44:35.787+0500] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=ticketon_etl_pipeline, task_id=scrape_events, run_id=scheduled__2026-11-29T01:00:00+00:00, execution_date=20261129T010000, start_date=20261130T182923, end_date=20261130T184435
+[2026-11-30T23:44:35.842+0500] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-11-30T23:44:35.854+0500] {taskinstance.py:3901} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-11-30T23:44:35.860+0500] {local_task_job_runner.py:245} INFO - ::endgroup::

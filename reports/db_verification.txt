@@ -1,0 +1,11 @@
+database: output.db
+total events: 400
+distinct event_id: 400
+distinct event_url: 400
+duplicate event_id groups: 0
+events with unknown price: 4
+avg known price: 6583.63
+min / max price: 0.0 / 209000.0
+by category: Theatre=210, Concerts=131, Children=15, Museums=13, Sports=13, Entertainment=11, Stand-up=4, Knowledge & Skills=2, Shows=1
+by city (top 8): Алматы=162, Астана=76, Караганда=23, Шымкент=20, Кокшетау=14, Костанай=14, Актау=12, Актобе=11
+REQUIREMENT >= 200 unique valid records: PASSED

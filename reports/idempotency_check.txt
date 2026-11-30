@@ -1,0 +1,6 @@
+Idempotency check on a COPY of data/output.db (2026-11-30T18:48:06Z); real database untouched
+before: rows,distinct_ids = (400, 400)
+re-load #1: inserted=0 updated=400 total=400 -> rows,distinct_ids = (400, 400)
+re-load #2: inserted=0 updated=400 total=400 -> rows,distinct_ids = (400, 400)
+UPSERT with 1 changed + 1 new synthetic row (copy only): inserted=1 updated=400 total=401
+RESULT: PASSED - no duplicates created

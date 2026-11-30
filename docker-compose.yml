@@ -1,0 +1,35 @@
+# One container: Airflow webserver + scheduler (SequentialExecutor, SQLite metadata DB)
+# plus Chromium for Playwright. The project folder is mounted, so data/ and logs/
+# appear directly on the host. The APPLICATION database is data/output.db;
+# Airflow's own metadata DB lives in a Docker volume and is a different thing.
+services:
+  airflow:
+    build: .
+    image: ticketon-airflow:local
+    container_name: ticketon_airflow
+    shm_size: "1gb"
+    working_dir: /opt/airflow/project
+    ports:
+      - "8080:8080"
+    environment:
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__EXECUTOR: SequentialExecutor
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: sqlite:////opt/airflow/meta/airflow.db
+      AIRFLOW__CORE__DAGS_FOLDER: /opt/airflow/project/dags
+      AIRFLOW__LOGGING__BASE_LOG_FOLDER: /opt/airflow/project/logs
+      AIRFLOW__CORE__DEFAULT_TIMEZONE: Asia/Almaty
+      AIRFLOW__WEBSERVER__EXPOSE_CONFIG: "True"
+      PYTHONPATH: /opt/airflow/project
+      PROJECT_ROOT: /opt/airflow/project
+      PLAYWRIGHT_BROWSERS_PATH: /opt/pw-browsers
+      TZ: Asia/Almaty
+    volumes:
+      - ./:/opt/airflow/project
+      - airflow_meta:/opt/airflow/meta
+    command: >
+      bash -c "airflow db migrate &&
+      airflow users create --username admin --password admin --firstname KBTU --lastname Team --role Admin --email admin@example.com || true;
+      airflow scheduler & exec airflow webserver --port 8080"
+
+volumes:
+  airflow_meta:
